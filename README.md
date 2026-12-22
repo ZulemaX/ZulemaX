@@ -54,7 +54,9 @@ Un espace conversationnel IA avec authentification, historique des échanges, st
 
 ### ESCAPE 99 — The Outside of the Room
 
-![ESCAPE 99 — Captures réelles de Mission 010 : Meridian Engine, Walking Loom et Parallax Court](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/escape-99-mission-010.jpg)
+![ESCAPE 99 — Affiche de direction artistique, The Outside of the Room](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/escape-99-key-art.jpg)
+
+*Illustration conceptuelle générée par IA, inspirée des environnements de Mission 010 — pas une capture de gameplay.*
 
 **Jeu 3D indépendant · Prototype avancé · Mission 010**
 
@@ -64,9 +66,11 @@ Une aventure d’évasion et d’exploration dans une installation futuriste où
 
 **Validation de la version Mission 010 :** 426 ressources chargées sans échec, 98 vérifications de progression réussies, 91 contrôles de régression Mission 009 et un test de coopération à deux processus validé.
 
-*Captures issues du moteur Godot, pas de concept art. Prototype en développement ; démo publique non disponible à ce stade.*
+**[Voir les captures réelles de Mission 010 — moteur Godot](https://github.com/ZulemaX/ZulemaX/blob/main/escape-99-mission-010.jpg)**
 
-*Les aperçus sont des captures des interfaces réelles. Les trois démos web sont accessibles sans compte Vercel ; les dépôts de code source restent privés. INFINITY utilise le rendu 3D avec accélération graphique ; certaines fonctions de ZORNEK peuvent nécessiter un compte dans l’application.*
+*Prototype en développement ; démo publique non disponible à ce stade.*
+
+*Les aperçus des trois applications web sont des captures des interfaces réelles. Les trois démos web sont accessibles sans compte Vercel ; les dépôts de code source restent privés. INFINITY utilise le rendu 3D avec accélération graphique ; certaines fonctions de ZORNEK peuvent nécessiter un compte dans l’application.*
 
 ## 🧩 Projets publics
 
