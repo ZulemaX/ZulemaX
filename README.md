@@ -22,41 +22,41 @@ Mon approche : comprendre le besoin, identifier les causes possibles, vérifier 
 
 Quatre projets personnels qui associent conception produit, développement web, architecture applicative, intelligence artificielle et création de jeux vidéo.
 
-### SCENORA — Emotion-driven K-drama discovery
+### SCENORA - Emotion-driven K-drama discovery
 
-[![SCENORA — aperçu de la page d’accueil](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/scenora-live.jpg)](https://scenora-two.vercel.app)
+[![SCENORA - aperçu de la page d’accueil](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/scenora-live.jpg)](https://scenora-two.vercel.app)
 
-**[▶ Tester SCENORA — démo en ligne](https://scenora-two.vercel.app)**
+**[▶ Tester SCENORA - démo en ligne](https://scenora-two.vercel.app)**
 
 Une plateforme de découverte de séries guidée par les émotions : catalogue interactif, recherche et filtres, recommandations personnalisées, collections et intégrations optionnelles de métadonnées.
 
 **Stack :** Next.js · React · TypeScript · API REST · Vitest · Playwright
 
-### INFINITY UNIVERSE — Beyond the known
+### INFINITY UNIVERSE - Beyond the known
 
-[![INFINITY UNIVERSE — aperçu réel de l’expérience 3D](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/infinity-universe-preview.png)](https://infinity-universe-sigma.vercel.app)
+[![INFINITY UNIVERSE - aperçu réel de l’expérience 3D](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/infinity-universe-preview.png)](https://infinity-universe-sigma.vercel.app)
 
-**[▶ Explorer INFINITY UNIVERSE — démo en ligne](https://infinity-universe-sigma.vercel.app)**
+**[▶ Explorer INFINITY UNIVERSE - démo en ligne](https://infinity-universe-sigma.vercel.app)**
 
 Une expérience immersive d'exploration spatiale : rendu 3D temps réel, navigation entre destinations, caméra interactive, shaders et qualité graphique adaptative.
 
 **Stack :** Next.js · React · TypeScript · Three.js · WebGL · GLSL
 
-### ZORNEK AI — Intelligence without boundaries
+### ZORNEK AI - Intelligence without boundaries
 
-[![ZORNEK AI — aperçu de l’espace de travail](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/zornek-ai-live.jpg)](https://zornek-ai.vercel.app)
+[![ZORNEK AI - aperçu de l’espace de travail](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/zornek-ai-live.jpg)](https://zornek-ai.vercel.app)
 
-**[▶ Tester ZORNEK AI — démo en ligne](https://zornek-ai.vercel.app)**
+**[▶ Tester ZORNEK AI - démo en ligne](https://zornek-ai.vercel.app)**
 
 Un espace conversationnel IA avec authentification, historique des échanges, streaming des réponses, persistance des données et passerelle fournisseur côté serveur. Les fonctionnalités avancées évoluent progressivement.
 
 **Stack :** Next.js · TypeScript · PostgreSQL · Drizzle ORM · Docker · Vitest · Playwright
 
-### ESCAPE 99 — The Outside of the Room
+### ESCAPE 99 - The Outside of the Room
 
-![ESCAPE 99 — Affiche de direction artistique, The Outside of the Room](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/escape-99-key-art.jpg)
+![ESCAPE 99 - Affiche de direction artistique, The Outside of the Room](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/escape-99-key-art.jpg)
 
-*Concept art — Direction artistique de Mission 010.*
+*Concept art - Direction artistique de Mission 010.*
 
 **Jeu 3D indépendant · Prototype avancé · Mission 010**
 
@@ -66,7 +66,7 @@ Une aventure d’évasion et d’exploration dans une installation futuriste où
 
 **Validation de la version Mission 010 :** 426 ressources chargées sans échec, 98 vérifications de progression réussies, 91 contrôles de régression Mission 009 et un test de coopération à deux processus validé.
 
-**[Voir les captures réelles de Mission 010 — moteur Godot](https://github.com/ZulemaX/ZulemaX/blob/main/escape-99-mission-010.jpg)**
+**[Voir les captures réelles de Mission 010 - moteur Godot](https://github.com/ZulemaX/ZulemaX/blob/main/escape-99-mission-010.jpg)**
 
 *Prototype en développement ; démo publique non disponible à ce stade.*
 
@@ -100,10 +100,10 @@ Prototypes en cours d'évolution, dont le code source reste privé. Présentatio
 
 ## 🔎 Ma démarche
 
-1. **Comprendre** — contexte, impact utilisateur, périmètre et symptômes.
-2. **Investiguer** — logs, données, connectivité, hypothèses et scénarios reproductibles.
-3. **Construire** — prototype, architecture, interface et règles métier.
-4. **Vérifier** — parcours, erreurs, cas limites et documentation des résultats.
+1. **Comprendre** - contexte, impact utilisateur, périmètre et symptômes.
+2. **Investiguer** - logs, données, connectivité, hypothèses et scénarios reproductibles.
+3. **Construire** - prototype, architecture, interface et règles métier.
+4. **Vérifier** - parcours, erreurs, cas limites et documentation des résultats.
 
 ---
 
