@@ -24,7 +24,9 @@ Trois projets personnels qui associent conception produit, développement web, a
 
 ### SCENORA — Emotion-driven K-drama discovery
 
-**[▶ Ouvrir SCENORA sur Vercel](https://scenora-two.vercel.app)**
+[![SCENORA — aperçu de la page d’accueil](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/scenora-live.jpg)](https://scenora-two.vercel.app)
+
+**[▶ Tester SCENORA — démo en ligne](https://scenora-two.vercel.app)**
 
 Une plateforme de découverte de séries guidée par les émotions : catalogue interactif, recherche et filtres, recommandations personnalisées, collections et intégrations optionnelles de métadonnées.
 
@@ -32,7 +34,9 @@ Une plateforme de découverte de séries guidée par les émotions : catalogue i
 
 ### INFINITY UNIVERSE — Beyond the known
 
-**[▶ Explorer INFINITY UNIVERSE sur Vercel](https://infinity-universe-sigma.vercel.app)**
+[![INFINITY UNIVERSE — aperçu réel de l’expérience 3D](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/infinity-universe-preview.png)](https://infinity-universe-sigma.vercel.app)
+
+**[▶ Explorer INFINITY UNIVERSE — démo en ligne](https://infinity-universe-sigma.vercel.app)**
 
 Une expérience immersive d'exploration spatiale : rendu 3D temps réel, navigation entre destinations, caméra interactive, shaders et qualité graphique adaptative.
 
@@ -40,13 +44,15 @@ Une expérience immersive d'exploration spatiale : rendu 3D temps réel, navigat
 
 ### ZORNEK AI — Intelligence without boundaries
 
-**[▶ Ouvrir ZORNEK AI sur Vercel](https://zornek-ai.vercel.app)**
+[![ZORNEK AI — aperçu de l’espace de travail](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/zornek-ai-live.jpg)](https://zornek-ai.vercel.app)
+
+**[▶ Tester ZORNEK AI — démo en ligne](https://zornek-ai.vercel.app)**
 
 Un espace conversationnel IA avec authentification, historique des échanges, streaming des réponses, persistance des données et passerelle fournisseur côté serveur. Les fonctionnalités avancées évoluent progressivement.
 
 **Stack :** Next.js · TypeScript · PostgreSQL · Drizzle ORM · Docker · Vitest · Playwright
 
-*Les liens ci-dessus pointent vers les versions déployées sur Vercel. Les dépôts de code source restent privés.*
+*Les aperçus sont des captures des interfaces réelles. Les démos sont accessibles sans compte Vercel ; les dépôts de code source restent privés. INFINITY utilise le rendu 3D avec accélération graphique ; certaines fonctions de ZORNEK peuvent nécessiter un compte dans l’application.*
 
 ## 🧩 Projets publics
 
