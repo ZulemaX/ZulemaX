@@ -6,7 +6,7 @@
 
 **From understanding complex incidents to designing practical digital solutions.**
 
-[Projets publics](#-projets-publics) · [Laboratoire personnel](#-laboratoire-personnel) · [Compétences](#-compétences-techniques)
+[Projets phares](#-projets-phares) · [Projets publics](#-projets-publics) · [Compétences](#-compétences-techniques)
 
 </div>
 
@@ -17,6 +17,30 @@
 Professionnelle du support applicatif IT, je travaille sur des problématiques de diagnostic, de disponibilité des applications et d'expérience utilisateur. En parallèle, je développe mes compétences à travers des projets personnels : applications web full stack, outils d'investigation, interfaces interactives et intégration de services IA.
 
 Mon approche : comprendre le besoin, identifier les causes possibles, vérifier les hypothèses, construire une solution et documenter ses limites.
+
+## 🚀 Projets phares
+
+Trois projets personnels qui associent conception produit, développement web, architecture applicative et expérimentation technique.
+
+### SCENORA — Emotion-driven K-drama discovery
+
+Une plateforme de découverte de séries guidée par les émotions : catalogue interactif, recherche et filtres, recommandations personnalisées, collections et intégrations optionnelles de métadonnées.
+
+**Stack :** Next.js · React · TypeScript · API REST · Vitest · Playwright
+
+### INFINITY UNIVERSE — Beyond the known
+
+Une expérience immersive d'exploration spatiale : rendu 3D temps réel, navigation entre destinations, caméra interactive, shaders et qualité graphique adaptative.
+
+**Stack :** Next.js · React · TypeScript · Three.js · WebGL · GLSL
+
+### ZORNEK AI — Intelligence without boundaries
+
+Un espace conversationnel IA avec authentification, historique des échanges, streaming des réponses, persistance des données et passerelle fournisseur côté serveur. Les fonctionnalités avancées évoluent progressivement.
+
+**Stack :** Next.js · TypeScript · PostgreSQL · Drizzle ORM · Docker · Vitest · Playwright
+
+*Ces trois projets sont présentés publiquement ici ; leurs dépôts de code restent privés pour le moment.*
 
 ## 🧩 Projets publics
 
@@ -34,9 +58,6 @@ Prototypes en cours d'évolution, dont le code source reste privé. Présentatio
 | Domaine exploré | Objectif technique |
 | :--- | :--- |
 | **Support & gestion d'incidents** | Structuration d'une investigation N2, distinction entre faits et hypothèses, plan de vérification et documentation. Prototype indépendant, sans données client réelles. |
-| **Intégration IA** | Workspace conversationnel avec authentification, historique, streaming et passerelle fournisseur côté serveur. |
-| **Exploration 3D** | Expérience spatiale interactive, rendu temps réel, caméra et adaptation de la qualité graphique. |
-| **Découverte de contenus** | Recherche, filtres, recommandations et expérience personnalisée avec stockage local. |
 
 ## ⚙ Compétences techniques
 
