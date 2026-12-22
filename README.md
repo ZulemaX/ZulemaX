@@ -56,7 +56,7 @@ Un espace conversationnel IA avec authentification, historique des échanges, st
 
 ![ESCAPE 99 — Affiche de direction artistique, The Outside of the Room](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/escape-99-key-art.jpg)
 
-*Illustration conceptuelle générée par IA, inspirée des environnements de Mission 010 — pas une capture de gameplay.*
+*Concept art — Direction artistique de Mission 010.*
 
 **Jeu 3D indépendant · Prototype avancé · Mission 010**
 
