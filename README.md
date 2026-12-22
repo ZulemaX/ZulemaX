@@ -24,11 +24,15 @@ Trois projets personnels qui associent conception produit, développement web, a
 
 ### SCENORA — Emotion-driven K-drama discovery
 
+**[▶ Ouvrir SCENORA sur Vercel](https://scenora-two.vercel.app)**
+
 Une plateforme de découverte de séries guidée par les émotions : catalogue interactif, recherche et filtres, recommandations personnalisées, collections et intégrations optionnelles de métadonnées.
 
 **Stack :** Next.js · React · TypeScript · API REST · Vitest · Playwright
 
 ### INFINITY UNIVERSE — Beyond the known
+
+**[▶ Explorer INFINITY UNIVERSE sur Vercel](https://infinity-universe-sigma.vercel.app)**
 
 Une expérience immersive d'exploration spatiale : rendu 3D temps réel, navigation entre destinations, caméra interactive, shaders et qualité graphique adaptative.
 
@@ -36,11 +40,13 @@ Une expérience immersive d'exploration spatiale : rendu 3D temps réel, navigat
 
 ### ZORNEK AI — Intelligence without boundaries
 
+**[▶ Ouvrir ZORNEK AI sur Vercel](https://zornek-ai.vercel.app)**
+
 Un espace conversationnel IA avec authentification, historique des échanges, streaming des réponses, persistance des données et passerelle fournisseur côté serveur. Les fonctionnalités avancées évoluent progressivement.
 
 **Stack :** Next.js · TypeScript · PostgreSQL · Drizzle ORM · Docker · Vitest · Playwright
 
-*Ces trois projets sont présentés publiquement ici ; leurs dépôts de code restent privés pour le moment.*
+*Les liens ci-dessus pointent vers les versions déployées sur Vercel. Les dépôts de code source restent privés.*
 
 ## 🧩 Projets publics
 
