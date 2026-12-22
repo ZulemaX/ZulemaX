@@ -20,7 +20,7 @@ Mon approche : comprendre le besoin, identifier les causes possibles, vérifier 
 
 ## 🚀 Projets phares
 
-Trois projets personnels qui associent conception produit, développement web, architecture applicative et expérimentation technique.
+Quatre projets personnels qui associent conception produit, développement web, architecture applicative, intelligence artificielle et création de jeux vidéo.
 
 ### SCENORA — Emotion-driven K-drama discovery
 
@@ -52,7 +52,21 @@ Un espace conversationnel IA avec authentification, historique des échanges, st
 
 **Stack :** Next.js · TypeScript · PostgreSQL · Drizzle ORM · Docker · Vitest · Playwright
 
-*Les aperçus sont des captures des interfaces réelles. Les démos sont accessibles sans compte Vercel ; les dépôts de code source restent privés. INFINITY utilise le rendu 3D avec accélération graphique ; certaines fonctions de ZORNEK peuvent nécessiter un compte dans l’application.*
+### ESCAPE 99 — The Outside of the Room
+
+![ESCAPE 99 — Captures réelles de Mission 010 : Meridian Engine, Walking Loom et Parallax Court](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/escape-99-mission-010.jpg)
+
+**Jeu 3D indépendant · Prototype avancé · Mission 010**
+
+Une aventure d’évasion et d’exploration dans une installation futuriste où l’architecture devient une énigme : ponts mobiles, mécanismes rotatifs, plateformes, checkpoints et sauvegardes. La progression alterne observation, logique, timing et exploration, avec une expérience solo et un système de coopération réseau.
+
+**Stack :** Godot 4 · GDScript · ENet · Physique 3D · MultiMesh · Tests automatisés
+
+**Validation de la version Mission 010 :** 426 ressources chargées sans échec, 98 vérifications de progression réussies, 91 contrôles de régression Mission 009 et un test de coopération à deux processus validé.
+
+*Captures issues du moteur Godot, pas de concept art. Prototype en développement ; démo publique non disponible à ce stade.*
+
+*Les aperçus sont des captures des interfaces réelles. Les trois démos web sont accessibles sans compte Vercel ; les dépôts de code source restent privés. INFINITY utilise le rendu 3D avec accélération graphique ; certaines fonctions de ZORNEK peuvent nécessiter un compte dans l’application.*
 
 ## 🧩 Projets publics
 
@@ -78,7 +92,7 @@ Prototypes en cours d'évolution, dont le code source reste privé. Présentatio
 | Diagnostic applicatif, analyse de logs et reproduction d'incidents | React, Next.js, TypeScript, JavaScript |
 | Analyse SQL et bases de données | Node.js, Express, PostgreSQL |
 | Investigation de connectivité et environnement Windows | API REST, intégration de services IA |
-| Qualification, escalade N2 et documentation technique | Git, Docker, tests et architecture applicative |
+| Qualification, escalade N2 et documentation technique | Git, Docker, tests et architecture applicative · Godot 4, GDScript |
 
 ## 🔎 Ma démarche
 
