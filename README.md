@@ -20,7 +20,7 @@ Mon approche : comprendre le besoin, identifier les causes possibles, vérifier 
 
 ## 🚀 Projets phares
 
-Quatre projets personnels qui associent conception produit, développement web, architecture applicative, intelligence artificielle et création de jeux vidéo.
+Cinq projets personnels qui associent conception produit, développement web, architecture applicative, intelligence artificielle et création de jeux vidéo.
 
 ### INFINITY UNIVERSE - Beyond the known
 
@@ -59,6 +59,18 @@ Une aventure d’évasion et d’exploration dans une installation futuriste où
 **[Voir les captures réelles de Mission 010 - moteur Godot](https://github.com/ZulemaX/ZulemaX/blob/main/escape-99-mission-010.jpg)**
 
 *Prototype en développement ; démo publique non disponible à ce stade.*
+
+### LUMEN RIOT - Neon Rebellion
+
+![LUMEN RIOT - menu principal, combat du chapitre III et aperçu mobile du chapitre V](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/lumen-riot-preview.jpg)
+
+**Jeu d'action et de plateformes 2D · PC & Android · Chapitres I à V jouables**
+
+Une aventure dans des mondes illustrés, entre combats dynamiques, énigmes, boss à plusieurs phases et exploration. Quatre personnages jouables (Lumi, Nyra, Selene et Orion), quatre armes, deux tenues par personnage, armurerie et sauvegarde des équipements. Le chapitre V, *The Ocean of Echoes*, introduit l'exploration sous-marine et de nouvelles mécaniques de combat.
+
+**Stack :** Godot 4.6.3 · GDScript · Animation 2D · Multitouch · Sauvegardes · Export Android ARM64 · Tests automatisés
+
+*Captures du moteur Godot : menu principal, combat du chapitre III et aperçu mis en scène du chapitre V. Prototype en développement ; APK Android exporté, tests sur appareil physique à venir. Démo publique non disponible à ce stade.*
 
 ### SCENORA - Emotion-driven K-drama discovery
 
