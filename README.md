@@ -22,16 +22,6 @@ Mon approche : comprendre le besoin, identifier les causes possibles, vérifier 
 
 Quatre projets personnels qui associent conception produit, développement web, architecture applicative, intelligence artificielle et création de jeux vidéo.
 
-### SCENORA - Emotion-driven K-drama discovery
-
-[![SCENORA - aperçu de la page d’accueil](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/scenora-live.jpg)](https://scenora-two.vercel.app)
-
-**[▶ Tester SCENORA - démo en ligne](https://scenora-two.vercel.app)**
-
-Une plateforme de découverte de séries guidée par les émotions : catalogue interactif, recherche et filtres, recommandations personnalisées, collections et intégrations optionnelles de métadonnées.
-
-**Stack :** Next.js · React · TypeScript · API REST · Vitest · Playwright
-
 ### INFINITY UNIVERSE - Beyond the known
 
 [![INFINITY UNIVERSE - aperçu réel de l’expérience 3D](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/infinity-universe-preview.png)](https://infinity-universe-sigma.vercel.app)
@@ -70,14 +60,39 @@ Une aventure d’évasion et d’exploration dans une installation futuriste où
 
 *Prototype en développement ; démo publique non disponible à ce stade.*
 
+### SCENORA - Emotion-driven K-drama discovery
+
+[![SCENORA - aperçu de la page d’accueil](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/scenora-live.jpg)](https://scenora-two.vercel.app)
+
+**[▶ Tester SCENORA - démo en ligne](https://scenora-two.vercel.app)**
+
+Une plateforme de découverte de séries guidée par les émotions : catalogue interactif, recherche et filtres, recommandations personnalisées, collections et intégrations optionnelles de métadonnées.
+
+**Stack :** Next.js · React · TypeScript · API REST · Vitest · Playwright
+
 *Les aperçus des trois applications web sont des captures des interfaces réelles. Les trois démos web sont accessibles sans compte Vercel ; les dépôts de code source restent privés. INFINITY utilise le rendu 3D avec accélération graphique ; certaines fonctions de ZORNEK peuvent nécessiter un compte dans l’application.*
 
 ## 🧩 Projets publics
 
-| Projet | Expérience | Technologies |
-| :--- | :--- | :--- |
-| **[Pawfect](https://github.com/ZulemaX/Pawfect)** | Marketplace de garde d'animaux : authentification, réservation, accès par rôle, messagerie et règles métier. | React · TypeScript · Express · PostgreSQL · Docker |
-| **[Moodie Garden](https://github.com/ZulemaX/Moodie-garden)** | Journal d'humeur interactif avec jardin évolutif, calendrier, statistiques et persistance locale. | React · TypeScript · Vite |
+### Pawfect - Marketplace de garde d'animaux
+
+[![Pawfect - aperçu de la page d'accueil](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/pawfect-live-preview.jpg)](https://github.com/ZulemaX/Pawfect)
+
+**[Voir le dépôt GitHub](https://github.com/ZulemaX/Pawfect)**
+
+Marketplace de garde d'animaux : authentification, réservation, accès par rôle, messagerie et règles métier. Capture de l'interface en mode aperçu avec profils fictifs.
+
+**Stack :** React · TypeScript · Express · PostgreSQL · Docker
+
+### Moodie Garden - Journal d'humeur interactif
+
+[![Moodie Garden - aperçu de l'interface](https://raw.githubusercontent.com/ZulemaX/ZulemaX/main/moodie-garden-live-preview.jpg)](https://github.com/ZulemaX/Moodie-garden)
+
+**[Voir le dépôt GitHub](https://github.com/ZulemaX/Moodie-garden)**
+
+Journal d'humeur interactif avec jardin évolutif, calendrier, statistiques et persistance locale.
+
+**Stack :** React · TypeScript · Vite
 
 Chaque dépôt contient une présentation de l'architecture et les instructions de lancement local.
 
